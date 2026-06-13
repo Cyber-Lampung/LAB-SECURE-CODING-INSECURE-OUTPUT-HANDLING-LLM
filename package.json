@@ -1,0 +1,11 @@
+{
+  "dependencies": {
+    "@types/axios": "^0.9.36",
+    "@types/express": "^5.0.6",
+    "axios": "^1.17.0",
+    "express": "^5.2.1",
+    "tsc": "^2.0.4",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3"
+  }
+}
